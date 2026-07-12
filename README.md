@@ -3,7 +3,7 @@
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>Active Directory</b>
-  - [Active Directory - Creating Users Through Powershell]((https://github.com/robschoen-mccullough1996/activedirectory-powershell))
+  - [Active Directory - Creating Users Through Powershell](https://github.com/robschoen-mccullough1996/activedirectory-powershell)
  
 <h2>🤳Connect with me:</h2>
 
